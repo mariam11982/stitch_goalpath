@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+server/goalpath.db
+server/goalpath.db-wal
+server/goalpath.db-shm
+*.log
+.DS_Store
+.idea/
+.vscode/
